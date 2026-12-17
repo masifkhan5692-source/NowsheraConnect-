@@ -1,0 +1,9 @@
+GitHub par upload karne ka tareeqa:
+
+1) ZIP ko extract karein.
+2) GitHub repository kholein.
+3) Add file > Upload files par click karein.
+4) Is folder ke andar ka tamam content select karein (README.md samait).
+5) Neeche Commit changes dabayein.
+
+Zaroori: sirf README.md upload na karein. ZIP file bhi repository mein upload na karein.
